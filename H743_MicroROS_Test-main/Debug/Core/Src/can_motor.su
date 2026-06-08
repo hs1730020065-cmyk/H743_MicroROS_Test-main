@@ -1,0 +1,7 @@
+../Core/Src/can_motor.c:31:26:CanMotor_ConfigFeedbackRx	56	static
+../Core/Src/can_motor.c:56:6:CanMotor_Init	8	static
+../Core/Src/can_motor.c:79:6:CanMotor_UpdateDiagnostics	72	static
+../Core/Src/can_motor.c:103:19:CanMotor_SendRawSpeed	64	static
+../Core/Src/can_motor.c:145:19:CanMotor_Stop	8	static
+../Core/Src/can_motor.c:150:19:CanMotor_Forward	24	static
+../Core/Src/can_motor.c:171:19:CanMotor_Reverse	16	static

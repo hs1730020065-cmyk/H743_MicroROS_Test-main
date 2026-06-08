@@ -1,0 +1,7 @@
+../Core/Src/can_motor.c:31:26:CanMotor_ConfigFeedbackRx	2
+../Core/Src/can_motor.c:56:6:CanMotor_Init	2
+../Core/Src/can_motor.c:79:6:CanMotor_UpdateDiagnostics	3
+../Core/Src/can_motor.c:103:19:CanMotor_SendRawSpeed	2
+../Core/Src/can_motor.c:145:19:CanMotor_Stop	1
+../Core/Src/can_motor.c:150:19:CanMotor_Forward	3
+../Core/Src/can_motor.c:171:19:CanMotor_Reverse	2
